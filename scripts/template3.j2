@@ -23,8 +23,8 @@ mission "Fleet: Deploy MSD on {{ origin }}"
 			`	Your crew starts MSD deployment operation on the orbit of {{ origin }}. Re-dock to use.`
 				accept
 	on accept
-#		remove log "MSD log" "Deployment"
-		log "MSD log" "Deployment" "MSD was deployed on <destination>. Warning, there is no spaceport in this location. Plan fuel budget accordingly."
+#		remove Log "MSD log" "Deployment"
+		log "MSD Log" "Deployment" "MSD was deployed on <destination>. Warning, there is no spaceport in this location. Plan fuel budget accordingly."
 		set "Fleet: Mobile Space Dock deployed"
 		set "Fleet: Mobile Space Dock deployed: {{ origin }}"
 		event "Fleet: Deploy MSD on {{ origin }}"
@@ -59,8 +59,8 @@ mission "Fleet: Pack MSD on {{ origin }}"
 			`	The crew hurries to complete the tedious checklist of MSD prepping for transport. It will take some time. Re-dock to complete procedure.`
 				accept
 	on accept
-#		remove log "MSD log" "Deployment"
-		log "MSD log" "Deployment" "The Mobile Space Dock equipment is stored onboard MSD. The ship ready for the next deployment."
+#		remove log "MSD Log" "Deployment"
+		log "MSD Log" "Deployment" "The Mobile Space Dock equipment is stored onboard MSD. The ship ready for the next deployment."
 		clear "Fleet: Mobile Space Dock deployed"
 		clear "Fleet: Mobile Space Dock deployed: {{ origin }}"
 		event "Fleet: Pack MSD on {{ origin }}"
