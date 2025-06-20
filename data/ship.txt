@@ -1,7 +1,7 @@
 ship "Mobile Space Dock"
 	name "Navy Mobile Space Dock Nx1"
-	sprite "MobileSpaceDock"
-	thumbnail "MobileSpaceDock-thumb"
+	sprite "ship/MobileSpaceDock"
+	thumbnail "thumbnail/MobileSpaceDock-thumb"
 	attributes
 		category "Utility"
 		"cost" 35560000
