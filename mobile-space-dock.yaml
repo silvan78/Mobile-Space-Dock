@@ -1,0 +1,13 @@
+name: Mobile Space Dock
+authors: Silvan78
+homepage: https://github.com/silvan78/Mobile-Space-Dock
+license: GPL-3+
+version: 0.9
+shortDescription: A deployable space dock vessesl.
+description: A ship for endless sky game, that allows for local outfitter "Navy Mobile Space Dock Outfitter" deployment on planets and stations lacking outfitter (or a spaceport). Be warned, this is not a late-game combat vessel. Rather a fragile utility vessel that needs a careful handling later in the game.
+url: https://github.com/silvan78/Mobile-Space-Dock/archive/refs/tags/0.9.zip
+iconUrl: https://raw.githubusercontent.com/silvan78/Mobile-Space-Dock/refs/heads/master/images/MobileSpaceDock-thumb.png
+autoupdate:
+  type: tag
+  updateUrl: https://github.com/silvan78/Mobile-Space-Dock.git
+  url: https://github.com/silvan78/Mobile-Space-Dock/archive/refs/tags/$version.zip
